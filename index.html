@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Echoes of the Void</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Intro Screen -->
+  <div id="intro-screen" class="screen">
+    <h1>Echoes of the Void</h1>
+    <p>
+      You are Pilot Vala. The Stardust has suffered critical system failures deep in space.  
+      A mysterious signal has appeared, and life support is unstable.  
+      You have only 30 seconds to solve each challenge and save your vessel.  
+      Each decision may define your survival or humanity’s legacy.
+    </p>
+    <button id="start-btn">Start Mission</button>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="game-screen" class="screen" style="display:none;">
+    <div id="timer-container">
+      Time Remaining: <span id="timer">02:00</span>
+    </div>
+    <div id="narrative"></div>
+    <div id="choices"></div>
+  </div>
+
+  <!-- Ending Screen -->
+  <!-- Ending Screen -->
+<div id="ending-screen" class="screen" style="display:none; text-align:center;">
+  <h2>Mission Complete!</h2>
+  <p id="ending-text"></p>
+  <button id="restart-btn">Restart Mission</button>
+</div>
+
+
+<script src="game.js"></script>
+</body>
+</html>
